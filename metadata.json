@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Meeting Summarizer",
+  "description": "Upload meeting audio recordings to automatically transcribe speech and generate structured summaries, decisions, and action items.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
