@@ -31,7 +31,7 @@ const execFileAsync = promisify(execFile);
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 const MAX_FILE_SIZE_BYTES = 10 * 1024 * 1024 * 1024; // 10 GB max media upload
 const INLINE_MEDIA_MAX_BYTES = 10 * 1024 * 1024; // 10 MB inline audio threshold
 const CHUNK_SPLIT_DURATION_SECONDS = 240; // 4-minute chunks for faster parallel transcription
